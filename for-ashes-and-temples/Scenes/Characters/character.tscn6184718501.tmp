@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bsad78vflqojl"]
+
+[ext_resource type="Script" uid="uid://dxouh7ipq2gxo" path="res://Scenes/Characters/character.gd" id="1_eu1pv"]
+[ext_resource type="Texture2D" uid="uid://bh7rc0bcv6ygy" path="res://Assets/Shadow.png" id="1_vu0vm"]
+
+[node name="Character" type="CharacterBody2D"]
+script = ExtResource("1_eu1pv")
+
+[node name="Shadow the Spritehog" type="Sprite2D" parent="."]
+texture = ExtResource("1_vu0vm")
+offset = Vector2(0, -2)
+
+[node name="Character Sprite" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]

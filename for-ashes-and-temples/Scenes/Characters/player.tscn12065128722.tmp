@@ -1,0 +1,110 @@
+[gd_scene load_steps=9 format=3 uid="uid://eawhpwfo0226"]
+
+[ext_resource type="PackedScene" uid="uid://bsad78vflqojl" path="res://Scenes/Characters/character.tscn" id="1_3etf2"]
+[ext_resource type="Texture2D" uid="uid://cwjlf1620n1i1" path="res://Assets/Sprite Sheet.png" id="2_40svl"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_40svl"]
+radius = 12.0
+height = 82.0
+
+[sub_resource type="Animation" id="Animation_40svl"]
+resource_name = "Idle"
+length = 1.0294147
+loop_mode = 1
+step = 0.029411765
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Character Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.029411765, 0.05882353, 0.0882353, 0.11764706, 0.14705883, 0.1764706, 0.20588236, 0.23529412, 0.2647059, 0.29411766, 0.32352942, 0.3529412, 0.38235295, 0.4117647, 0.44117647, 0.47058824, 0.5, 0.5294118, 0.5588235, 0.5882353, 0.61764705, 0.64705884, 0.6764706, 0.7058824, 0.7352941, 0.7647059, 0.7941176, 0.8235294, 0.85294116, 0.88235295, 0.9117647, 0.9411765, 0.97058827, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(3, 0), Vector2i(4, 0), Vector2i(5, 0), Vector2i(6, 0), Vector2i(7, 0), Vector2i(8, 0), Vector2i(9, 0), Vector2i(10, 0), Vector2i(11, 0), Vector2i(12, 0), Vector2i(13, 0), Vector2i(14, 0), Vector2i(15, 0), Vector2i(16, 0), Vector2i(17, 0), Vector2i(18, 0), Vector2i(19, 0), Vector2i(20, 0), Vector2i(21, 0), Vector2i(22, 0), Vector2i(23, 0), Vector2i(24, 0), Vector2i(25, 0), Vector2i(26, 0), Vector2i(27, 0), Vector2i(28, 0), Vector2i(29, 0), Vector2i(30, 0), Vector2i(31, 0), Vector2i(32, 0), Vector2i(33, 0), Vector2i(34, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_al8ar"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Character Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gy20a"]
+resource_name = "Walk"
+length = 1.2500042
+loop_mode = 1
+step = 0.041666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Character Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45000002, 0.5, 0.55, 0.6, 0.65000004, 0.7, 0.75, 0.8, 0.85, 0.90000004, 0.95, 1, 1.0500001, 1.1, 1.15, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(3, 1), Vector2i(4, 1), Vector2i(5, 1), Vector2i(6, 1), Vector2i(7, 1), Vector2i(8, 1), Vector2i(9, 1), Vector2i(10, 1), Vector2i(11, 1), Vector2i(12, 1), Vector2i(13, 1), Vector2i(14, 1), Vector2i(15, 1), Vector2i(16, 1), Vector2i(17, 1), Vector2i(18, 1), Vector2i(19, 1), Vector2i(20, 1), Vector2i(21, 1), Vector2i(22, 1), Vector2i(23, 1), Vector2i(24, 1), Vector2i(25, 1), Vector2i(26, 1), Vector2i(27, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_cqrjx"]
+resource_name = "punch"
+length = 0.3529441
+step = 0.029411765
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Character Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.029411765, 0.05882353, 0.0882353, 0.11764706, 0.14705883, 0.1764706, 0.20588236, 0.23529412, 0.2647059, 0.29411766, 0.32352942, 0.3529412),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(5, 2), Vector2i(6, 2), Vector2i(7, 2), Vector2i(8, 2), Vector2i(9, 2), Vector2i(10, 2), Vector2i(11, 2), Vector2i(12, 2), Vector2i(13, 2), Vector2i(14, 2), Vector2i(15, 2), Vector2i(16, 2), Vector2i(17, 2)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gy20a"]
+_data = {
+&"Idle": SubResource("Animation_40svl"),
+&"Light": SubResource("Animation_cqrjx"),
+&"RESET": SubResource("Animation_al8ar"),
+&"Walk": SubResource("Animation_gy20a")
+}
+
+[node name="Player" instance=ExtResource("1_3etf2")]
+collision_layer = 2
+collision_mask = 9
+speed = 90.0
+
+[node name="Shadow the Spritehog" parent="." index="0"]
+scale = Vector2(2.46, 2.46)
+
+[node name="Character Sprite" parent="." index="1"]
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_40svl")
+centered = false
+offset = Vector2(-142.105, -248.61)
+hframes = 35
+vframes = 7
+
+[node name="CollisionShape2D" parent="." index="2"]
+position = Vector2(-3, -4)
+rotation = -1.5707964
+shape = SubResource("CapsuleShape2D_40svl")
+
+[node name="AnimationPlayer" parent="." index="3"]
+libraries = {
+&"": SubResource("AnimationLibrary_gy20a")
+}

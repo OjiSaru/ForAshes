@@ -1,0 +1,42 @@
+[gd_scene load_steps=6 format=3 uid="uid://c7ukis6ro73pc"]
+
+[ext_resource type="PackedScene" uid="uid://bayxbl28wgncj" path="res://Scenes/Stages/stage.tscn" id="1_f3sb7"]
+[ext_resource type="Script" uid="uid://djlcjocc6wtbx" path="res://world.gd" id="1_tlwt5"]
+[ext_resource type="PackedScene" uid="uid://dg7mg3mxa51fy" path="res://Props/barrel.tscn" id="2_aqk2v"]
+[ext_resource type="PackedScene" uid="uid://eawhpwfo0226" path="res://Scenes/Characters/player.tscn" id="2_fj7yv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tlwt5"]
+size = Vector2(6, 320)
+
+[node name="World" type="Node2D"]
+script = ExtResource("1_tlwt5")
+
+[node name="Stage" parent="." instance=ExtResource("1_f3sb7")]
+
+[node name="Camera" type="Camera2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="Invsible Walls" type="Node2D" parent="Camera"]
+position = Vector2(-320, -180)
+
+[node name="left wall" type="StaticBody2D" parent="Camera/Invsible Walls"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera/Invsible Walls/left wall"]
+position = Vector2(0, 180)
+shape = SubResource("RectangleShape2D_tlwt5")
+
+[node name="Right wall" type="StaticBody2D" parent="Camera/Invsible Walls"]
+position = Vector2(640, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera/Invsible Walls/Right wall"]
+position = Vector2(0, 180)
+shape = SubResource("RectangleShape2D_tlwt5")
+
+[node name="ActorsContainer" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Player" parent="ActorsContainer" instance=ExtResource("2_fj7yv")]
+position = Vector2(151, 180)
+
+[node name="Barrel" parent="ActorsContainer" instance=ExtResource("2_aqk2v")]
+position = Vector2(338, 215)
